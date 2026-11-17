@@ -2,8 +2,8 @@ const autoApprentissage = {
   title: "Expertises récentes et divers",
   title_us: "New areas of Expertise and Miscellaneous",
   experiment: {
-    label: "Apprentissage autodidacte et expérimentations",
-    label_us: "Autodidactic learning",
+    label: "IA et agents d'IA",
+    label_us: "AI and AI agents",
     description: "J'ai expérimenté le déploiement d'IA on-premise ainsi que l'automatisation de tâches et de processus.",
     description_us: "I have experimented with the deployment of on-premise AI as well as the automation of tasks and processes.",
     details: "Cette démarche personnelle me permet de confronter des scénarios de déploiement d'IA et des solutions d'automatisation à des environnements concrets, en dehors de mes missions professionnelles.",
