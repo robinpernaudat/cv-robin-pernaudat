@@ -4,7 +4,7 @@
 [tasks."0-build"]
 dir = "{{cwd}}/edit"
 description = "Compile le projet React"
-run = "npm run build  && cp -rf dist/* ../ "
+run = "npm run build  && cp -rf dist/* ../    && cp -rf images/ ../  "
 
 [tasks."1-serve"]
 description = "Compile et lance nginx en local"
