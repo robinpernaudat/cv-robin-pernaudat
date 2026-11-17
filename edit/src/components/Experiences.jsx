@@ -53,18 +53,20 @@ const experiences = [
   {
     period: "02-2019 à 10-2019",
     period_us: "02-2019 - 10-2019",
-    title: "Développement logiciel",
-    title_us: "Software development",
+    title: "Bootstrap entreprise et PoC complet",
+    title_us: "Company bootstrap and PoC development",
     company: "Projet entrepreneurial",
     context: "Solution de télé-sauvegarde en vue d'une création d'entreprise.",
     context_us: "Backup solution in view of launching a company.",
     highlights: [
       "Développement C++ et Erlang pour le moteur logiciel.",
       "Développement du site de management d'un groupe de machines.",
+      "Distribution du système sur des serveurs de plusieurs fournisseurs et sur des serveurs on-premise chez le client.",
     ],
     highlights_us: [
       "C++ and Erlang development for the software engine.",
       "Development of the management website for a fleet of machines.",
+      "Distributed deployment on servers from several providers and on-premise servers at the client.",
     ],
   },
   {
