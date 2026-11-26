@@ -30,7 +30,7 @@ const experiences = [
       "Tests automatisés",
       "Préparation du dossier technique en vue d'une certification de dispositif médical",
       "Choix techniques et mise en place de l'infrastructure IT, du serveur de supervision et des outils de management des robots.",
-      "Stack technique : HTML5, JavaScript, C, C++ moderne, Qt5, SQLite, Mariadb, Rust, Windows, Linux/CentOS, synchronisation BDD, MQTT, Kinect Azure, robot Kuka LBR Med",
+      "Stack technique : Python, C, C++ moderne, Qt5, SQLite, Mariadb, Rust, HTML5, JavaScript, Windows, Linux/CentOS, temps réel, communication bas niveau, synchronisation BDD, MQTT, Kinect Azure, robot Kuka LBR Med",
     ],
     highlights_us: [
       "Transition from Prototype to Industrialization, from concept to product",
@@ -52,7 +52,7 @@ const experiences = [
       "Automated tests",
       "Preparation of the technical documentation for medical device certification",
       "Technical choices and setup of the IT infrastructure, the Rust supervision server and the robot management tools.",
-      "Technical stack : HTML5, JavaScript, C, modern C++, Qt5, SQLite, Mariadb, Rust, Windows, Linux/CentOS, DB Sync, MQTT, Kinect Azure, Kuka LBR Med robot",
+      "Technical stack : Python, C, modern C++, Qt5, SQLite, Mariadb, Rust, HTML5, JavaScript, Windows, Linux/CentOS, real-time systems, low-level communication, DB Sync, MQTT, Kinect Azure, Kuka LBR Med robot",
     ],
   },
   {
