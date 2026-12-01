@@ -26,8 +26,10 @@ export default function App() {
         <Header lang={lang} onToggleLanguage={toggleLanguage} />
 
         <div className="space-y-6 text-base leading-relaxed text-slate-700 sm:text-lg">
-          <FormationWidget lang={lang} /> 
-          <AutoApprentissage lang={lang} />
+          <div className="space-y-3">
+            <FormationWidget lang={lang} />
+            <AutoApprentissage lang={lang} />
+          </div>
           <Experiences lang={lang} alwaysVisibleCount={5} />
         </div>
       </section>

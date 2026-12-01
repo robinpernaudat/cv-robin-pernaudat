@@ -48,7 +48,7 @@ export default function AutoApprentissage({ lang = "fr" }) {
   const toggleLabel = isOpen ? (isEnglish ? "Close" : "Replier") : isEnglish ? "Expand" : "Déplier";
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6">
+    <section className={`rounded-2xl border border-slate-200 bg-slate-50/70 ${isOpen ? "p-5 sm:p-6" : "px-4 py-2 sm:px-5"}`}>
       <button
         type="button"
         onClick={() => setIsOpen((current) => !current)}
