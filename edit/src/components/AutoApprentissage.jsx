@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 const autoApprentissage = {
   title: "Expertises récentes et divers",
   title_us: "New areas of Expertise and Miscellaneous",
@@ -40,23 +42,39 @@ const getContent = (lang) => {
 };
 
 export default function AutoApprentissage({ lang = "fr" }) {
+  const [isOpen, setIsOpen] = useState(false);
   const content = getContent(lang);
+  const isEnglish = lang === "en";
+  const toggleLabel = isOpen ? (isEnglish ? "Close" : "Replier") : isEnglish ? "Expand" : "Déplier";
 
   return (
     <section className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6">
-      <h2 className="text-lg font-semibold text-slate-800 sm:text-xl">{content.title}</h2>
-      <div className="mt-4 space-y-3">
-        <article className="rounded-xl border border-slate-200 bg-white p-4">
-          <p className="text-sm font-semibold uppercase tracking-wide text-slate-500">{content.experiment.label}</p>
-          <p className="mt-2 text-sm text-slate-700">{content.experiment.description}</p>
-          <p className="mt-2 text-sm text-slate-700">{content.experiment.details}</p>
-          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-700">
-            {content.experiment.points.map((point) => (   //
-              <li key={point}>{point}</li>
-            ))}
-          </ul>
-        </article>
-      </div>
+      <button
+        type="button"
+        onClick={() => setIsOpen((current) => !current)}
+        className="flex w-full items-center justify-between gap-4 text-left"
+        aria-expanded={isOpen}
+      >
+        <h2 className="text-lg font-semibold text-slate-800 sm:text-xl">{content.title}</h2>
+        <span className="rounded-full border border-slate-300 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-slate-600">
+          {toggleLabel}
+        </span>
+      </button>
+
+      {isOpen ? (
+        <div className="mt-4 space-y-3">
+          <article className="rounded-xl border border-slate-200 bg-white p-4">
+            <p className="text-sm font-semibold uppercase tracking-wide text-slate-500">{content.experiment.label}</p>
+            <p className="mt-2 text-sm text-slate-700">{content.experiment.description}</p>
+            <p className="mt-2 text-sm text-slate-700">{content.experiment.details}</p>
+            <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-700">
+              {content.experiment.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          </article>
+        </div>
+      ) : null}
     </section>
   );
 }
